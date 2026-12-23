@@ -303,7 +303,7 @@ fun ActiveExerciseSetContent(
                 accentColor = accentColor,
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(215.dp)
+                    .height(238.dp)
             )
 
             // Concise Form Cues
